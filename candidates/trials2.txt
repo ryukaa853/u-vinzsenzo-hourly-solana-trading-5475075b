@@ -1,0 +1,28 @@
+combo base                         devFull    -662 (bh -869) tr 53 dd7.8% | 72h pnl   -199 exc     73 med     75 win 82% worst -109 tr 28
+combo base                         d-0.08%: pnl  -408 exc   236 win 80% d+0.00%: pnl   -60 exc    38 win 40% d+0.08%: pnl   389 exc   -91 win 22% | avgExc 61
+combo H6                           devFull    -654 (bh -869) tr 62 dd7.8% | 72h pnl   -208 exc     63 med     64 win 65% worst -114 tr 36
+combo H6                           d-0.08%: pnl  -406 exc   239 win 78% d+0.00%: pnl   -58 exc    40 win 37% d+0.08%: pnl   396 exc   -84 win 20% | avgExc 65
+combo ebase.9 slope.35 emin.3      devFull    -696 (bh -869) tr 41 dd8.6% | 72h pnl   -212 exc     60 med     69 win 71% worst -116 tr 26
+combo ebase.9 slope.35 emin.3      d-0.08%: pnl  -454 exc   190 win 82% d+0.00%: pnl   -62 exc    36 win 42% d+0.08%: pnl   398 exc   -82 win 25% | avgExc 48
+combo ebase.85 slope.5 emin.25     devFull    -657 (bh -869) tr 56 dd7.8% | 72h pnl   -205 exc     66 med     71 win 76% worst -111 tr 31
+combo ebase.85 slope.5 emin.25     d-0.08%: pnl  -414 exc   230 win 80% d+0.00%: pnl   -61 exc    36 win 40% d+0.08%: pnl   395 exc   -86 win 23% | avgExc 60
+combo ebase.8 slope.25             devFull    -699 (bh -869) tr 43 dd8.5% | 72h pnl   -207 exc     64 med     90 win 82% worst -115 tr 23
+combo ebase.8 slope.25             d-0.08%: pnl  -447 exc   197 win 80% d+0.00%: pnl   -62 exc    36 win 42% d+0.08%: pnl   395 exc   -85 win 23% | avgExc 49
+combo scoreW.3                     devFull    -656 (bh -869) tr 51 dd7.8% | 72h pnl   -198 exc     74 med     79 win 82% worst -111 tr 29
+combo scoreW.3                     d-0.08%: pnl  -412 exc   232 win 80% d+0.00%: pnl   -59 exc    39 win 42% d+0.08%: pnl   395 exc   -86 win 23% | avgExc 62
+combo scoreW.5                     devFull    -659 (bh -869) tr 50 dd7.8% | 72h pnl   -200 exc     71 med     80 win 82% worst -119 tr 32
+combo scoreW.5                     d-0.08%: pnl  -414 exc   230 win 77% d+0.00%: pnl   -63 exc    35 win 42% d+0.08%: pnl   393 exc   -88 win 23% | avgExc 59
+combo invvol.6                     devFull    -654 (bh -869) tr 50 dd7.8% | 72h pnl   -198 exc     74 med     71 win 82% worst -108 tr 28
+combo invvol.6                     d-0.08%: pnl  -410 exc   234 win 77% d+0.00%: pnl   -60 exc    38 win 40% d+0.08%: pnl   395 exc   -85 win 23% | avgExc 62
+combo top6                         devFull    -655 (bh -869) tr 50 dd7.6% | 72h pnl   -206 exc     66 med     66 win 71% worst -119 tr 34
+combo top6                         d-0.08%: pnl  -414 exc   230 win 80% d+0.00%: pnl   -63 exc    35 win 42% d+0.08%: pnl   385 exc   -95 win 22% | avgExc 57
+combo L6,12,24                     devFull    -718 (bh -869) tr 40 dd8.5% | 72h pnl   -207 exc     65 med     76 win 82% worst -132 tr 25
+combo L6,12,24                     d-0.08%: pnl  -421 exc   224 win 78% d+0.00%: pnl   -64 exc    34 win 40% d+0.08%: pnl   382 exc   -99 win 23% | avgExc 53
+combo init.5                       devFull    -548 (bh -869) tr 46 dd6.7% | 72h pnl   -172 exc    100 med    144 win 71% worst -183 tr 28
+combo init.5                       d-0.08%: pnl  -358 exc   286 win 82% d+0.00%: pnl   -41 exc    57 win 42% d+0.08%: pnl   363 exc  -117 win 27% | avgExc 75
+combo init.9                       devFull    -760 (bh -869) tr 52 dd8.8% | 72h pnl   -226 exc     46 med     38 win 65% worst -116 tr 28
+combo init.9                       d-0.08%: pnl  -465 exc   179 win 73% d+0.00%: pnl   -71 exc    27 win 37% d+0.08%: pnl   420 exc   -60 win 18% | avgExc 48
+combo alpha.35 thr.01              devFull    -659 (bh -869) tr 51 dd7.9% | 72h pnl   -197 exc     75 med     82 win 82% worst -111 tr 28
+combo alpha.35 thr.01              d-0.08%: pnl  -414 exc   230 win 78% d+0.00%: pnl   -60 exc    38 win 43% d+0.08%: pnl   380 exc  -101 win 22% | avgExc 56
+combo alpha.7 thr.02               devFull    -642 (bh -869) tr 51 dd7.6% | 72h pnl   -204 exc     68 med     65 win 65% worst -105 tr 29
+combo alpha.7 thr.02               d-0.08%: pnl  -407 exc   237 win 80% d+0.00%: pnl   -62 exc    36 win 40% d+0.08%: pnl   400 exc   -81 win 23% | avgExc 64

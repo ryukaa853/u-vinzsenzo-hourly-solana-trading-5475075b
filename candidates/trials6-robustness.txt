@@ -1,0 +1,12 @@
+-- seed42 block6
+ drift-0.08% chosen init.3: exc334 win75% | init0: exc390 win77% | init.45: exc299 win77% | offset0 init.65: exc262 win77% | ebase.85: exc300 win73%
+ drift+0.00% chosen init.3: exc61 win50% | init0: exc71 win47% | init.45: exc52 win47% | offset0 init.65: exc47 win47% | ebase.85: exc56 win47%
+ drift+0.08% chosen init.3: exc-131 win18% | init0: exc-160 win20% | init.45: exc-113 win18% | offset0 init.65: exc-93 win20% | ebase.85: exc-116 win17%
+-- seed99 block3
+ drift-0.08% chosen init.3: exc296 win70% | init0: exc343 win72% | init.45: exc265 win75% | offset0 init.65: exc234 win77% | ebase.85: exc265 win70%
+ drift+0.00% chosen init.3: exc41 win45% | init0: exc44 win45% | init.45: exc40 win43% | offset0 init.65: exc35 win45% | ebase.85: exc35 win47%
+ drift+0.08% chosen init.3: exc-153 win23% | init0: exc-196 win27% | init.45: exc-131 win22% | offset0 init.65: exc-104 win22% | ebase.85: exc-139 win27%
+-- seed123 block12
+ drift-0.08% chosen init.3: exc208 win80% | init0: exc239 win78% | init.45: exc190 win82% | offset0 init.65: exc184 win82% | ebase.85: exc172 win78%
+ drift+0.00% chosen init.3: exc-44 win27% | init0: exc-57 win27% | init.45: exc-40 win28% | offset0 init.65: exc-15 win32% | ebase.85: exc-44 win25%
+ drift+0.08% chosen init.3: exc-207 win10% | init0: exc-260 win10% | init.45: exc-181 win10% | offset0 init.65: exc-134 win17% | ebase.85: exc-190 win10%

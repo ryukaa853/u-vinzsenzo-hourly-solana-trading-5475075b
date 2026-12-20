@@ -1,0 +1,16 @@
+chosen-ish                         devFull    -623 (bh -869) tr 51 dd7.5% | 72h pnl   -191 exc     81 med     98 win 82% worst -133 tr 29
+chosen-ish                         d-0.08%: pnl  -397 exc   247 win 80% d+0.00%: pnl   -54 exc    43 win 42% d+0.08%: pnl   386 exc   -94 win 23% | avgExc 66
+fast.18                            devFull    -794 (bh -869) tr185 dd9.0% | 72h pnl   -238 exc     33 med     26 win 53% worst -162 tr 82
+fast.18                            d-0.08%: pnl  -421 exc   223 win 70% d+0.00%: pnl   -74 exc    24 win 32% d+0.08%: pnl   403 exc   -77 win 20% | avgExc 57
+fast.12                            devFull    -805 (bh -869) tr277 dd9.1% | 72h pnl   -254 exc     18 med     11 win 53% worst -190 tr 146
+fast.12                            d-0.08%: pnl  -423 exc   221 win 67% d+0.00%: pnl   -71 exc    27 win 32% d+0.08%: pnl   407 exc   -74 win 20% | avgExc 58
+fast.25                            devFull    -833 (bh -869) tr107 dd9.3% | 72h pnl   -231 exc     41 med      6 win 53% worst -116 tr 55
+fast.25                            d-0.08%: pnl  -408 exc   236 win 75% d+0.00%: pnl   -67 exc    31 win 32% d+0.08%: pnl   401 exc   -80 win 20% | avgExc 62
+fast.18 H6                         devFull    -822 (bh -869) tr181 dd9.2% | 72h pnl   -248 exc     24 med     17 win 53% worst -167 tr 91
+fast.18 H6                         d-0.08%: pnl  -428 exc   216 win 72% d+0.00%: pnl   -77 exc    21 win 32% d+0.08%: pnl   401 exc   -79 win 20% | avgExc 53
+fast.18 ebase.85 slope.5           devFull    -810 (bh -869) tr209 dd9.2% | 72h pnl   -244 exc     28 med     -7 win 47% worst -149 tr 104
+fast.18 ebase.85 slope.5           d-0.08%: pnl  -444 exc   201 win 68% d+0.00%: pnl   -74 exc    24 win 30% d+0.08%: pnl   420 exc   -61 win 20% | avgExc 55
+fast.18 init.55                    devFull    -769 (bh -869) tr185 dd8.8% | 72h pnl   -238 exc     33 med     21 win 53% worst -160 tr 85
+fast.18 init.55                    d-0.08%: pnl  -414 exc   231 win 72% d+0.00%: pnl   -68 exc    30 win 32% d+0.08%: pnl   400 exc   -80 win 20% | avgExc 60
+fast.18 init.75                    devFull    -807 (bh -869) tr188 dd9.1% | 72h pnl   -248 exc     23 med      8 win 53% worst -163 tr 86
+fast.18 init.75                    d-0.08%: pnl  -421 exc   223 win 72% d+0.00%: pnl   -73 exc    25 win 35% d+0.08%: pnl   401 exc   -80 win 20% | avgExc 56

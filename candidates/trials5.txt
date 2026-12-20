@@ -1,0 +1,14 @@
+off6 init0                         devFull    -330 (bh -869) tr 36 dd5.1% | 72h pnl   -143 exc    128 med    162 win 71% worst -363 tr 30
+off6 init0                         d-0.08%: pnl  -278 exc   366 win 78% d+0.00%: pnl   -37 exc    61 win 45% d+0.08%: pnl   316 exc  -165 win 22% | avgExc 87
+off6 init.3                        devFull    -443 (bh -869) tr 35 dd5.7% | 72h pnl   -165 exc    107 med    154 win 65% worst -258 tr 33
+off6 init.3                        d-0.08%: pnl  -333 exc   311 win 77% d+0.00%: pnl   -48 exc    50 win 43% d+0.08%: pnl   345 exc  -136 win 22% | avgExc 75
+off6 init.45                       devFull    -501 (bh -869) tr 31 dd6.3% | 72h pnl   -177 exc     94 med    116 win 65% worst -197 tr 31
+off6 init.45                       d-0.08%: pnl  -368 exc   276 win 77% d+0.00%: pnl   -56 exc    41 win 42% d+0.08%: pnl   362 exc  -119 win 20% | avgExc 66
+off6 init.65                       devFull    -583 (bh -869) tr 39 dd7.1% | 72h pnl   -193 exc     78 med    115 win 71% worst -126 tr 30
+off6 init.65                       d-0.08%: pnl  -403 exc   241 win 78% d+0.00%: pnl   -64 exc    34 win 38% d+0.08%: pnl   383 exc   -98 win 20% | avgExc 59
+off3 init.45                       devFull    -671 (bh -869) tr 54 dd7.6% | 72h pnl   -185 exc     86 med     74 win 76% worst -140 tr 35
+off3 init.45                       d-0.08%: pnl  -369 exc   275 win 75% d+0.00%: pnl   -54 exc    44 win 42% d+0.08%: pnl   367 exc  -114 win 25% | avgExc 68
+off6 init.45 ebase.85              devFull    -551 (bh -869) tr 35 dd7.0% | 72h pnl   -192 exc     80 med    107 win 65% worst -195 tr 32
+off6 init.45 ebase.85              d-0.08%: pnl  -398 exc   247 win 75% d+0.00%: pnl   -59 exc    39 win 43% d+0.08%: pnl   374 exc  -107 win 20% | avgExc 60
+off6 init.45 alpha.65              devFull    -523 (bh -869) tr 41 dd6.4% | 72h pnl   -188 exc     84 med    100 win 71% worst -196 tr 36
+off6 init.45 alpha.65              d-0.08%: pnl  -372 exc   272 win 77% d+0.00%: pnl   -56 exc    42 win 40% d+0.08%: pnl   377 exc  -104 win 20% | avgExc 70
